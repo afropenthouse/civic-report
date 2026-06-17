@@ -147,7 +147,7 @@ export function ReportForm() {
 
       const data = await response.json();
       setSubmitStatus('success');
-      setSubmitMessage(`Report #${data.reportId} submitted successfully!`);
+      setSubmitMessage('Report submitted successfully!');
 
       // Reset form after 2 seconds
       setTimeout(() => {
